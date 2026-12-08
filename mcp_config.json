@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "project-sync": {
+      "command": "/bin/sh",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/run-node.sh",
+        "${PLUGIN_ROOT}/dist/server.mjs",
+        "--data-dir=${PLUGIN_DATA}",
+        "--html=${PLUGIN_ROOT}/dist/app.html"
+      ]
+    }
+  }
+}

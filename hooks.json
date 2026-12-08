@@ -1,0 +1,19 @@
+{
+  "codex-project-bridge": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "/bin/sh ./scripts/run-node.sh ./scripts/sync-ls-bridge.mjs",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "/bin/sh ./scripts/run-node.sh ./scripts/sync-ls-bridge.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

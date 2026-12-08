@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.data/
+*.tmp
+*.log
+ls_bridge.json
+state.json

@@ -1,0 +1,21 @@
+{
+  "name": "project-sync",
+  "displayName": "Codex 项目栏 (Project Sync)",
+  "version": "2.0.0",
+  "description": "完全复刻 Codex 桌面端侧边栏：在侧边栏创建虚拟项目并同步本地真实文件夹，在项目下直接开启、毫秒级切换、置顶、归档、重命名并行对话，并统一管理自动化与技能。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Codex 项目栏",
+    "新建项目「亚太数模」并直接在该项目下创建新对话",
+    "列出所有同步项目及其下属对话"
+  ],
+  "author": {
+    "name": "harrisonbear",
+    "url": "https://github.com/harrisonbear"
+  },
+  "homepage": "https://github.com/harrisonbear/agy-codex-sidebar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harrisonbear/agy-codex-sidebar.git"
+  }
+}
